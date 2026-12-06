@@ -27,13 +27,13 @@ Uint32 frame_time;
 float calcFPS;
 
 enum portraitFace {neutralFace, neutralFace2, angryFace, angryFace2, angryFace3, happyFace, happyFace2, happyFace3, 
-sadFace, mairiFace, mairiFace2, surpriseFace, surpriseFace2, surpriseFace3, blushFace, blushFace2};
+sadFace, sadFace2, sadFace3, mairiFace, mairiFace2, surpriseFace, surpriseFace2, surpriseFace3, blushFace, blushFace2};
 
 enum playerChars {playerLS, playerHG, playerCAT};
 playerChars playerChar = playerLS;
 enum friendChars {friendLS, friendHG, friendCAT};
-friendChars friendChar = friendHG;
-enum bgIDEnum {bgStreet1, bgStreet1Evening, bgStreet2, bgLivingRoom, bgGrocery, bgStore, bgStoreInside};
+friendChars friendChar = friendCAT;
+enum bgIDEnum {bgStreet1, bgStreet1Evening, bgStreet2, bgLivingRoom, bgGrocery, bgStore, bgStoreInside, bgBedroom1, bgBlack};
 enum sceneIDEnum {scene0, scene0_1, scene0_1_1, scene0_1_1_1, scene0_1_1_1_1, scene0_1_1_1_1_1, scene0_1_1_1_1_2, scene0_1_1_1_2, scene0_1_1_2_1, scene0_1_1_2_2, scene0_1_2, scene0_1_1_2, scene0_2, scene0_1_2_2, scene0_1_2_1};
 sceneIDEnum sceneID = 	scene0;
 enum charIDEnum {marycatie = -7, all = -6, unknown = -5, clerk = -4, protag = -3, none = -2, mom = -1, nathan, mary, catie, hal, link};

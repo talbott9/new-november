@@ -1,7 +1,7 @@
 TTF_Font *gFont, *gFontOutline;
 TTF_Font* gFancyFont = NULL;
 TTF_Font* gBigFancyFont = NULL;
-LTexture gTextbox, gCoastBG, gMenuBG, gStreet1BG, gStreet1EveningBG, gStreet2BG, gLivingRoomBG, gGroceryBG, gStoreBG, gStoreInsideBG;
+LTexture gTextbox, gCoastBG, gMenuBG, gStreet1BG, gStreet1EveningBG, gStreet2BG, gLivingRoomBG, gGroceryBG, gStoreBG, gStoreInsideBG, gBedroom1BG, gBlackBG;
 LTexture gLSPortrait, gHGPortrait, gCatiePortrait, gHalPortrait, gLinkPortrait;
 LTexture gCharFace[NUM_CHARS][NUM_FACES];
 
@@ -20,6 +20,8 @@ void loadFaces() {
   faceDir[angryFace2] = "faceangry2.png";
   faceDir[angryFace3] = "faceangry3.png";
   faceDir[sadFace] = "facesad.png";
+  faceDir[sadFace2] = "facesad2.png";
+  faceDir[sadFace3] = "facesad3.png";
   faceDir[happyFace] = "facehappy.png";
   faceDir[happyFace2] = "facehappy2.png";
   faceDir[happyFace3] = "facehappy3.png";
@@ -30,7 +32,6 @@ void loadFaces() {
   faceDir[surpriseFace3] = "facesurprise3.png";
   faceDir[blushFace] = "faceblush.png";
   faceDir[blushFace2] = "faceblush2.png";
-  
   for(int i = 0; i < NUM_CHARS; i++) {
     for(int j = 0; j < NUM_FACES; j++) {
 		if(std::filesystem::exists("resources/chars/" + nameStr[i] + "/" + nameStr[i] + faceDir[j]))
@@ -52,7 +53,9 @@ bool loadMedia() {
   gStreet2BG.loadFromFile("resources/bg/street2.png");
   gGroceryBG.loadFromFile("resources/bg/grocery.png");
   gStoreBG.loadFromFile("resources/bg/store.png");
+  gBedroom1BG.loadFromFile("resources/bg/bedroom1.png");
   gStoreInsideBG.loadFromFile("resources/bg/storeinside.png");
+  gBlackBG.loadFromFile("resources/bg/black.png");
   if(!gLSPortrait.loadFromFile("resources/chars/nathan/nathanportrait.png"))
     success = false;
   if(!gHGPortrait.loadFromFile("resources/chars/mary/maryportrait.png"))

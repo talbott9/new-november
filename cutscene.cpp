@@ -655,6 +655,12 @@ void Cutscene::play() {
     case bgStoreInside:
       gBackground = gStoreInsideBG;
       break;
+	case bgBedroom1:
+	  gBackground = gBedroom1BG;
+	  break;
+	case bgBlack:
+	  gBackground = gBlackBG;
+	  break;
     }
     bgAlpha = 0;
     bgWaitTicks = 0;

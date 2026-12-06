@@ -55,6 +55,9 @@ void Cutscene::indexScript() {
       case friendHG:
 		nathanMaryScript();
 		break;
+	  case friendCAT:
+		nathanCatieScript();
+		break;
       }
       
       break;
