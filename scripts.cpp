@@ -136,10 +136,27 @@ void Cutscene::determineScene(sceneIDEnum sId, int selButton) {
     case scene0_1_2:
       sceneID = scene0_1_2_1;
       break;
-      
     case scene0_1_1_2:
       sceneID = scene0_1_1_2_1;
       break;
+	case scene0_2:
+	  sceneID = scene0_2_1;
+	  break;
+	case scene0_2_1:
+	  sceneID = scene0_2_1_1;
+	  break;
+	case scene0_2_1_1:
+	  sceneID = scene0_2_1_1_1;
+	  break;
+	case scene0_2_2:
+	  sceneID = scene0_2_2_1;
+	  break;
+	case scene0_2_2_1:
+	  sceneID = scene0_2_2_1_1;
+	  break;
+	case scene0_2_1_2:
+	  sceneID = scene0_2_1_2_1;
+	  break;
     }
     break;
   case 1:
@@ -165,6 +182,24 @@ void Cutscene::determineScene(sceneIDEnum sId, int selButton) {
     case scene0_1_2:
       sceneID = scene0_1_2_2;
       break;
+	case scene0_2:
+	  sceneID = scene0_2_2;
+	  break;
+	case scene0_2_1:
+	  sceneID = scene0_2_1_2;
+	  break;
+	case scene0_2_1_1:
+	  sceneID = scene0_2_1_1_2;
+	  break;
+	case scene0_2_2:
+	  sceneID = scene0_2_2_2;
+	  break;
+	case scene0_2_2_1:
+	  sceneID = scene0_2_2_1_2;
+	  break;
+	case scene0_2_1_2:
+	  sceneID = scene0_2_1_2_2;
+	  break;
     }
     break;
   }

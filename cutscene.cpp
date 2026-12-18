@@ -239,8 +239,8 @@ void Cutscene::addChoice(int number, std::string c1, std::string c2, std::string
   numChoiceBoxes[scriptLine.size()-1] = number;
 }
 
-//type 3 - fade in, type 5 - fade in w/ pause
-//type 4 - fade out, type 2 - fade out with pause
+//type 3 - fade in no pause, type 5 - fade in yes pause
+//type 4 - fade out no pause, type 2 - fade out yes pause
 void Cutscene::changeShowCharacter(charIDEnum characterID, portraitFace fac, int x, int y, int w, int h, int textureNumber, bool shew, int type) {
   if(characterID == protag) {
     protagPortrait->alpha = 255;
