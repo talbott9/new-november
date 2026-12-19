@@ -32,6 +32,7 @@ void loadFaces() {
   faceDir[surpriseFace3] = "facesurprise3.png";
   faceDir[blushFace] = "faceblush.png";
   faceDir[blushFace2] = "faceblush2.png";
+  faceDir[blushFace3] = "faceblush3.png";
   for(int i = 0; i < NUM_CHARS; i++) {
     for(int j = 0; j < NUM_FACES; j++) {
 		if(std::filesystem::exists("resources/chars/" + nameStr[i] + "/" + nameStr[i] + faceDir[j]))
